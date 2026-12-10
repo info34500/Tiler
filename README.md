@@ -1,7 +1,7 @@
 # Tiler
 
 A KDE Plasma 6 wallpaper plugin that **fixes the resolution bug of Plasma's
-Tiled wallpaper** (*En mosaïque* in French).
+Tiled wallpaper.
 
 ## The bug
 
