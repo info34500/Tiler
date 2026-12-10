@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Authors": [ { "Name": "titi8530" } ],
+        "Description": "Fixes the resolution bug of the Tiled wallpaper: tiles are shown pixel for pixel whatever the display scaling, plus a fit-to-height mode for phone wallpapers",
+        "Description[de]": "Behebt den Auflösungsfehler des gekachelten Hintergrunds: Kacheln werden unabhängig von der Skalierung Pixel für Pixel angezeigt, dazu ein Modus zur Anpassung an die Höhe für Handy-Hintergründe",
+        "Description[es]": "Corrige el error de resolución del fondo en mosaico: las teselas se muestran píxel a píxel sea cual sea el escalado, más un modo de ajuste a la altura para fondos de móvil",
+        "Description[fr]": "Corrige le bug de résolution du fond d'écran en mosaïque : les motifs sont affichés pixel pour pixel quelle que soit la mise à l'échelle, avec en plus un mode ajusté à la hauteur pour les fonds d'écran de téléphone",
+        "Description[it]": "Corregge il bug di risoluzione dello sfondo affiancato: le tessere sono mostrate pixel per pixel qualunque sia il ridimensionamento, più una modalità adattata all'altezza per gli sfondi del telefono",
+        "Description[pt_BR]": "Corrige o bug de resolução do papel de parede em mosaico: os blocos são exibidos pixel a pixel qualquer que seja a escala, além de um modo ajustado à altura para papéis de parede de celular",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "io.github.info34500.tiler",
+        "License": "GPLv2+",
+        "Name": "Tiler",
+        "Version": "1.0.0",
+        "Website": "https://github.com/info34500/Tiler"
+    },
+    "X-KDE-ParentApp": "org.kde.plasmashell",
+    "X-Plasma-DropMimeTypes": [
+        "image/avif", "image/heif", "image/jpeg", "image/png",
+        "image/bmp", "image/tiff", "image/webp", "image/gif"
+    ]
+}

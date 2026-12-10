@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiler 1.0.0\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "@label:listbox"
+msgid "Layout:"
+msgstr "Anordnung:"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Tiled"
+msgstr "Gekachelt"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles"
+msgstr "Zentriert gekachelt"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles, fit to screen height"
+msgstr "Zentriert gekachelt, an Bildschirmhöhe angepasst"
+
+msgctxt "@label:listbox"
+msgid "Display scale:"
+msgstr "Bildschirmskalierung:"
+
+msgctxt "@item:inlistbox display scale"
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgctxt "@item:inlistbox percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@label"
+msgid "Image:"
+msgstr "Bild:"
+
+msgctxt "@action:button"
+msgid "Select Image…"
+msgstr "Bild auswählen …"
+
+msgctxt "@info"
+msgid "Tiles are shown pixel for pixel (1 image pixel = 1 screen pixel), whatever the display scaling. “Fit to screen height” resizes the image to the screen height, for phone wallpapers. Keep “Automatic” unless the tiles look wrongly sized."
+msgstr "Kacheln werden Pixel für Pixel angezeigt (1 Bildpixel = 1 Bildschirmpixel), unabhängig von der Skalierung. „An Bildschirmhöhe angepasst“ passt das Bild an die Bildschirmhöhe an, für Handy-Hintergründe. Belassen Sie „Automatisch“, außer die Kacheln wirken falsch skaliert."
+
+msgctxt "@item:inlistbox file filter"
+msgid "Images (%1)"
+msgstr "Bilder (%1)"
+
+msgctxt "@title:window"
+msgid "Open Image"
+msgstr "Bild öffnen"

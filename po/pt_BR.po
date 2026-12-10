@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiler 1.0.0\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "@label:listbox"
+msgid "Layout:"
+msgstr "Disposição:"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Tiled"
+msgstr "Mosaico"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles"
+msgstr "Mosaico centralizado"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles, fit to screen height"
+msgstr "Mosaico centralizado, ajustado à altura"
+
+msgctxt "@label:listbox"
+msgid "Display scale:"
+msgstr "Escala da tela:"
+
+msgctxt "@item:inlistbox display scale"
+msgid "Automatic"
+msgstr "Automática"
+
+msgctxt "@item:inlistbox percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label"
+msgid "Image:"
+msgstr "Imagem:"
+
+msgctxt "@action:button"
+msgid "Select Image…"
+msgstr "Selecionar imagem…"
+
+msgctxt "@info"
+msgid "Tiles are shown pixel for pixel (1 image pixel = 1 screen pixel), whatever the display scaling. “Fit to screen height” resizes the image to the screen height, for phone wallpapers. Keep “Automatic” unless the tiles look wrongly sized."
+msgstr "Os blocos são exibidos pixel a pixel (1 pixel da imagem = 1 pixel da tela), qualquer que seja a escala. “Ajustado à altura” redimensiona a imagem para a altura da tela, para papéis de parede de celular. Deixe “Automática” a menos que o tamanho dos blocos pareça incorreto."
+
+msgctxt "@item:inlistbox file filter"
+msgid "Images (%1)"
+msgstr "Imagens (%1)"
+
+msgctxt "@title:window"
+msgid "Open Image"
+msgstr "Abrir imagem"

@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiler 1.0.0\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "@label:listbox"
+msgid "Layout:"
+msgstr "Disposition :"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Tiled"
+msgstr "Mosaïque"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles"
+msgstr "Mosaïque centrée"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles, fit to screen height"
+msgstr "Mosaïque centrée, ajustée à la hauteur"
+
+msgctxt "@label:listbox"
+msgid "Display scale:"
+msgstr "Échelle de l'écran :"
+
+msgctxt "@item:inlistbox display scale"
+msgid "Automatic"
+msgstr "Automatique"
+
+msgctxt "@item:inlistbox percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@label"
+msgid "Image:"
+msgstr "Image :"
+
+msgctxt "@action:button"
+msgid "Select Image…"
+msgstr "Choisir une image…"
+
+msgctxt "@info"
+msgid "Tiles are shown pixel for pixel (1 image pixel = 1 screen pixel), whatever the display scaling. “Fit to screen height” resizes the image to the screen height, for phone wallpapers. Keep “Automatic” unless the tiles look wrongly sized."
+msgstr "Les motifs sont affichés pixel pour pixel (1 pixel de l'image = 1 pixel de l'écran), quelle que soit la mise à l'échelle. « Ajustée à la hauteur » redimensionne l'image à la hauteur de l'écran, pour les fonds d'écran de téléphone. Laissez « Automatique » sauf si la taille des motifs semble incorrecte."
+
+msgctxt "@item:inlistbox file filter"
+msgid "Images (%1)"
+msgstr "Images (%1)"
+
+msgctxt "@title:window"
+msgid "Open Image"
+msgstr "Ouvrir une image"

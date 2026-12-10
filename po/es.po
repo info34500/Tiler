@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiler 1.0.0\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "@label:listbox"
+msgid "Layout:"
+msgstr "Disposición:"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Tiled"
+msgstr "En mosaico"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles"
+msgstr "Mosaico centrado"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles, fit to screen height"
+msgstr "Mosaico centrado, ajustado a la altura"
+
+msgctxt "@label:listbox"
+msgid "Display scale:"
+msgstr "Escala de pantalla:"
+
+msgctxt "@item:inlistbox display scale"
+msgid "Automatic"
+msgstr "Automático"
+
+msgctxt "@item:inlistbox percentage"
+msgid "%1%"
+msgstr "%1 %"
+
+msgctxt "@label"
+msgid "Image:"
+msgstr "Imagen:"
+
+msgctxt "@action:button"
+msgid "Select Image…"
+msgstr "Seleccionar imagen…"
+
+msgctxt "@info"
+msgid "Tiles are shown pixel for pixel (1 image pixel = 1 screen pixel), whatever the display scaling. “Fit to screen height” resizes the image to the screen height, for phone wallpapers. Keep “Automatic” unless the tiles look wrongly sized."
+msgstr "Las teselas se muestran píxel a píxel (1 píxel de imagen = 1 píxel de pantalla), sea cual sea el escalado. «Ajustado a la altura» adapta la imagen a la altura de la pantalla, para fondos de móvil. Deje «Automático» salvo que el tamaño de las teselas parezca incorrecto."
+
+msgctxt "@item:inlistbox file filter"
+msgid "Images (%1)"
+msgstr "Imágenes (%1)"
+
+msgctxt "@title:window"
+msgid "Open Image"
+msgstr "Abrir imagen"

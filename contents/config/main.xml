@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="Image" type="String">
+      <label>Tile image path</label>
+      <default></default>
+    </entry>
+    <!-- 0 = tiled, 1 = centered tiles, 2 = centered tiles fit to screen height -->
+    <entry name="Mode" type="Int">
+      <default>0</default>
+    </entry>
+    <!-- 0 = automatic; otherwise forced display scale (1.25, 1.5…) -->
+    <entry name="ScaleOverride" type="Double">
+      <default>0</default>
+    </entry>
+  </group>
+</kcfg>

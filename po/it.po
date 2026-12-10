@@ -1,0 +1,55 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tiler 1.0.0\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "@label:listbox"
+msgid "Layout:"
+msgstr "Disposizione:"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Tiled"
+msgstr "Affiancato"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles"
+msgstr "Affiancato centrato"
+
+msgctxt "@item:inlistbox wallpaper layout"
+msgid "Centered tiles, fit to screen height"
+msgstr "Affiancato centrato, adattato all'altezza"
+
+msgctxt "@label:listbox"
+msgid "Display scale:"
+msgstr "Scala dello schermo:"
+
+msgctxt "@item:inlistbox display scale"
+msgid "Automatic"
+msgstr "Automatica"
+
+msgctxt "@item:inlistbox percentage"
+msgid "%1%"
+msgstr "%1%"
+
+msgctxt "@label"
+msgid "Image:"
+msgstr "Immagine:"
+
+msgctxt "@action:button"
+msgid "Select Image…"
+msgstr "Seleziona immagine…"
+
+msgctxt "@info"
+msgid "Tiles are shown pixel for pixel (1 image pixel = 1 screen pixel), whatever the display scaling. “Fit to screen height” resizes the image to the screen height, for phone wallpapers. Keep “Automatic” unless the tiles look wrongly sized."
+msgstr "Le tessere sono mostrate pixel per pixel (1 pixel dell'immagine = 1 pixel dello schermo), qualunque sia il ridimensionamento. «Adattato all'altezza» ridimensiona l'immagine all'altezza dello schermo, per gli sfondi del telefono. Lascia «Automatica» a meno che la dimensione delle tessere non sembri errata."
+
+msgctxt "@item:inlistbox file filter"
+msgid "Images (%1)"
+msgstr "Immagini (%1)"
+
+msgctxt "@title:window"
+msgid "Open Image"
+msgstr "Apri immagine"
