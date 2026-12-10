@@ -18,7 +18,7 @@ interface bigger, not resample your wallpaper.
   ratio kept), then tiled with one tile centered. Useful for portrait phone
   wallpapers.
 
-Layouts: **Tiled**, **Centered tiles**, **Centered tiles, fit to screen height**.
+Layouts: **Tiled**, **Centered tiles**, **fit to screen height**.
 
 The scaling is detected automatically for each screen; a manual override is
 available. The interface is translated into English, French, German, Spanish,
